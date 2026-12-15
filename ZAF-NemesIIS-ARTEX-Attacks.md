@@ -60,4 +60,5 @@ ZAF has not yet been tested against ARTEX. For the full design, requirements, an
 
 ---
 
-© 2026 ZTUnion LLC. All rights reserved. Contact: [info@ztunion.com](mailto:info@ztunion.com)
+© 2026 ZTUnion LLC. All rights reserved.
+Contact: [info@ztunion.com](mailto:info@ztunion.com)
