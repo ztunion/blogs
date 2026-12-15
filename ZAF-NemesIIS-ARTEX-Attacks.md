@@ -59,6 +59,7 @@ ZAF has not yet been tested against ARTEX. For the full design, requirements, an
 [5] Microsoft Threat Intelligence, ["What defenders need to know about ARTEX, the agentic AI framework threat actors abuse"](https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/), Nov. 25, 2026.
 
 ---
-
+##
 © 2026 ZTUnion LLC. All rights reserved.
+
 Contact: [info@ztunion.com](mailto:info@ztunion.com)
