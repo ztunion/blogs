@@ -1,6 +1,7 @@
 # ZAF for the NemesIIS / ARTEX Attacks
 
 *Possession is not authorization*
+
 December 2026 · ZTUnion
 
 In December 2026, Microsoft reported that attackers used ARTEX and similar agentic offensive frameworks to exploit NemesIIS (CVE-2026-142748), a critical ASP.NET vulnerability. [1][2] Attackers used it to plant webshells on US government servers. [2] In one ARTEX campaign, attackers went from first targeting to highly privileged cloud access in under three hours. [1] The speed is new. The exposure is not: a vulnerable server, and whatever authority it holds once compromised.
