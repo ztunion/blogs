@@ -1,6 +1,6 @@
 # ZAF for the NemesIIS / ARTEX Attacks
 
-December 2026 | ZTUnion
+December 2026 · ZTUnion
 
 **An attacker who takes the server should not get its keys.**
 
@@ -34,5 +34,5 @@ ZAF Willamette, the open-source ZAF reference implementation, is at [github.com/
 [2] The Register, ["Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw"](https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528), Dec. 14, 2026.
 
 ---
-
-© 2026 ZTUnion LLC. All rights reserved. Contact: [info@ztunion.com](mailto:info@ztunion.com)
+##@
+© 2026 ZTUnion LLC. All rights reserved.  Contact: [info@ztunion.com](mailto:info@ztunion.com)
