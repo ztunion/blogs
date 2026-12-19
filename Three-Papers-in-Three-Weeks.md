@@ -3,7 +3,9 @@
 Draft · December 2026 · ZTUnion LLC*
 
 <br>
+
 *Disclaimer: this article was researched and written with AI assistance.*
+
 <br>
 
 [A paper](https://hexagonmath.org/2612.03093v1) by Jaehyung Kim at Stanford appeared quietly this month. It is not on ePrint or arXiv, and no independent review or discussion of it has surfaced, which is odd given what it claims. It appears to matter more than the two papers that came before it, and to have drawn the least attention.
