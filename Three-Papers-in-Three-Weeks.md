@@ -47,12 +47,12 @@ So what does it touch? Theorem 1 states its own conditions: a prime modulus abov
 | Scheme | Underlying problem | Degree / modulus | Designed strength | Status |
 |---|---|---|---|---|
 | ML-KEM-512/768/1024 | Module-LWE, rank 2/3/4 | 256 / 3,329 | NIST cat. 1, 3, 5 | Doesn't apply at these numbers. Its modulus is about 79 times below the theorem's stated minimum, and its secret is a bundle of polynomials rather than one |
-| ML-DSA-44/65/87 | Module-LWE, secret of 4/5/7 polys | 256 / 8,380,417 | NIST cat. 2, 3, 5 | Partly met. The modulus is big enough, but its published key is rounded, so the errors an attacker sees may be too large, and its secret is a bundle of several polynomials. Both need checking |
+| ML-DSA-44/65/87 | Module-LWE, secret of 4/5/7 polys | 256 / 8,380,417 | NIST cat. 2, 3, 5 | Partly met. The modulus is big enough. The rounded public key and the bundled secret both need checking |
 | FN-DSA-512/1024 | NTRU | 512, 1024 / 12,289 | NIST cat. 1, 5 | Different puzzle. Its modulus is also below that minimum, by a factor of 85 at degree 512 and 341 at 1,024 |
 | SLH-DSA | Hash functions | n/a | NIST cat. 1, 3, 5 | Different mathematics. Built on hash functions, not rings |
 | NTRU Prime | NTRU over a non-cyclotomic ring | 653–1,277 / prime | 128–256 bit | Its ring is outside the family the attack covers |
-| BGV, BFV, CKKS | Ring-LWE, rank 1 | 8,192–131,072 / 2^200–2^800 | 128 bit | Possibly relevant. The individual primes in its modulus may be big enough. Whether the errors and samples fit the attack is unknown |
-| TFHE / FHEW bootstrapping | LWE and Ring-LWE | 1,024–2,048 / 2^32–2^64 | 128 bit | Possibly relevant. Its polynomials are short enough to matter, but its modulus is a power of two rather than a prime, and its keys are not the two samples the attack needs |
+| BGV, BFV, CKKS | Ring-LWE, rank 1 | 8,192–131,072 / 2^200–2^800 | 128 bit | Possibly relevant. Its modulus is built from smaller primes, and one of those could be large enough for the attack. Whether the errors and samples fit is unknown |
+| TFHE / FHEW bootstrapping | LWE and Ring-LWE | 1,024–2,048 / 2^32–2^64 | 128 bit | Unclear. Shorter polynomials make it worth investigating, but its modulus is a power of two rather than a prime, and whether its bootstrapping keys satisfy the attack's mathematical conditions remains unknown 
 
 <br>
 
