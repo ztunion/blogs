@@ -42,6 +42,8 @@ One thing deserves to be blunt. On the power-of-two cyclotomic structures used b
 
 So what does it touch? Theorem 1 states its own conditions: a prime modulus above a minimum set by the degree and the size of the error coefficients, errors bounded in a specified basis, and two samples with independent uniform public multipliers. These are sufficient conditions, which matters for reading what follows. Falling outside them means the theorem does not guarantee recovery, not that the scheme has been proven safe. A scheme satisfying them can still meet its intended security level under conventional attack estimates.
 
+<br>
+
 | Scheme | Underlying problem | Degree / modulus | Designed strength | Status |
 |---|---|---|---|---|
 | ML-KEM-512/768/1024 | Module-LWE, rank 2/3/4 | 256 / 3,329 | NIST cat. 1, 3, 5 | Doesn't apply at these numbers. Its modulus is about 79 times below the theorem's stated minimum, and its secret is a bundle of polynomials rather than one |
@@ -51,6 +53,8 @@ So what does it touch? Theorem 1 states its own conditions: a prime modulus abov
 | NTRU Prime | NTRU over a non-cyclotomic ring | 653–1,277 / prime | 128–256 bit | Its ring is outside the family the attack covers |
 | BGV, BFV, CKKS | Ring-LWE, rank 1 | 8,192–131,072 / 2^200–2^800 | 128 bit | Possibly relevant. The individual primes in its modulus may be big enough. Whether the errors and samples fit the attack is unknown |
 | TFHE / FHEW bootstrapping | LWE and Ring-LWE | 1,024–2,048 / 2^32–2^64 | 128 bit | Possibly relevant. Its polynomials are short enough to matter, but its modulus is a power of two rather than a prime, and its keys are not the two samples the attack needs |
+
+<br>
 
 The strength column gives each scheme's designed security level, not a new estimate. Nothing here establishes that these schemes are weaker than advertised, and claims that lattice security has fallen to 78 or 68 bits have no published method behind them.
 
