@@ -1,14 +1,13 @@
 # Three Papers in Three Weeks
 
 Draft · December 2026 · ZTUnion LLC*
+##
 
 *Disclaimer: this article was researched and written with AI assistance.*
 
-##
+<br>
 
 [A paper](https://hexagonmath.org/2612.03093v1) by Jaehyung Kim at Stanford appeared quietly this month. It is not on ePrint or arXiv, and no independent review or discussion of it has surfaced, which is odd given what it claims. It appears to matter more than the two papers that came before it, and to have drawn the least attention.
-
-<br>
 
 The claim, in plain terms. Much of the post-quantum cryptography replacing RSA and ECC belongs to a family called lattice-based cryptography, named after mathematical structures resembling grids in hundreds or thousands of dimensions. Many of these schemes rest on puzzles built from polynomials, the kind you met in school: 3x² + 7x + 2, whose coefficients are 3, 7 and 2, except with 256 terms in ML-KEM's case. Those polynomials, together with the rules for performing arithmetic on them, form algebraic structures called rings. One important family of rings is called *cyclotomic*, whose properties come from dividing a circle into equally spaced points. Multiply two polynomials and the result comes out roughly twice as long, so you need a rule for folding the extra terms back in. ML-KEM's rule replaces every x²⁵⁶ with −1, which keeps the result inside 256 terms. The underlying puzzle is called Ring Learning With Errors, or Ring-LWE: recover a hidden secret from relationships deliberately obscured by small random errors. Two of the standards NIST approved build on closely related puzzles. ML-KEM establishes encryption keys and ML-DSA creates digital signatures. Both use cyclotomic structures, and both are being rolled out worldwide right now, which is the whole reason any of this matters.
 
