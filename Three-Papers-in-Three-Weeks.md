@@ -1,7 +1,6 @@
 # Three Papers in Three Weeks
 
 Draft · December 2026 · ZTUnion LLC*
-##
 
 *Disclaimer: this article was researched and written with AI assistance.*
 
