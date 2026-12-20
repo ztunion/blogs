@@ -2,7 +2,6 @@
 
 Draft · December 2026 · ZTUnion
 
-<br>
 
 *Disclaimer: this article was researched and written with AI assistance.*
 
